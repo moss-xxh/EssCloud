@@ -1,0 +1,44 @@
+# Backup files
+*.bak
+*.bak2
+*.bak3
+*.bak4
+*.bak5
+*.bak6
+*.bak7
+*.bak8
+*_副本.html
+
+# Test files
+test-*.html
+test_*.html
+test-*.js
+
+# Python scripts (development tools)
+*.py
+
+# Report and documentation files (development)
+*-REPORT.md
+*-REPORT-FINAL.md
+*-FIX-REPORT.md
+*翻译完成报告*.md
+*完成报告*.md
+*.txt
+
+# Temporary files
+.DS_Store
+*.log
+.playwright-mcp/
+.spec-workflow/
+
+# IDE
+.vscode/
+.idea/
+
+# Old/duplicate files
+*-old.html
+*-backup.html
+cabinet-detail-backup.html
+dashboard.html.broken-backup
+dashboard.html.git-version
+device1-original-complete.html
