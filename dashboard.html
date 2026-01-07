@@ -1351,7 +1351,7 @@
             let labels, chargeData, dischargeData, revenueData;
             
             // 获取当前语言设置
-            const currentLanguage = localStorage.getItem('language') || 'zh';
+            const currentLanguage = localStorage.getItem('language') || 'en';
 
             switch(period) {
                 case 'day':
@@ -1460,7 +1460,7 @@
                                             // 使用特殊字符来创建间距
                                             const spaces = '\u00A0\u00A0\u00A0\u00A0'; // 不间断空格
                                             // 根据语言设置决定是否显示单位
-                                            const lang = localStorage.getItem('language') || 'zh';
+                                            const lang = localStorage.getItem('language') || 'en';
                                             const unit = lang === 'en' ? '' : '个';
                                             const text = label.padEnd(8, '\u00A0') + spaces +
                                                         String(value + unit).padStart(6, '\u00A0') + spaces +

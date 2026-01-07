@@ -812,7 +812,7 @@
 
         // 获取翻译文本的辅助函数（必须在 sites 数组之前定义）
         function getTranslation(key) {
-            const lang = localStorage.getItem('language') || 'zh';
+            const lang = localStorage.getItem('language') || 'en';
             if (typeof translations !== 'undefined' && translations[lang]) {
                 return translations[lang][key] || key;
             }
@@ -893,7 +893,7 @@
                             date.setTime(date.getTime() - Math.floor(Math.random() * 7 * 24 * 60 * 60 * 1000));
                             
                             // 根据当前语言生成设备名称
-                            const lang = localStorage.getItem('language') || 'zh';
+                            const lang = localStorage.getItem('language') || 'en';
                             const deviceName = lang === 'zh' ? `储能柜#${i}` : `Cabinet#${i}`;
 
                             alarms.push({
@@ -1424,7 +1424,7 @@
 
         // 初始化flatpickr日期选择器
         function initializeDatePickers() {
-            const lang = localStorage.getItem('language') || 'zh';
+            const lang = localStorage.getItem('language') || 'en';
             const locale = lang === 'zh' ? flatpickr.l10ns.zh : flatpickr.l10ns.default;
             const dateFormat = lang === 'zh' ? 'Y-m-d' : 'Y-m-d';
 
@@ -1447,7 +1447,7 @@
 
         // 更新日期选择器语言
         function updateDatePickersLanguage() {
-            const lang = localStorage.getItem('language') || 'zh';
+            const lang = localStorage.getItem('language') || 'en';
             const locale = lang === 'zh' ? flatpickr.l10ns.zh : flatpickr.l10ns.default;
 
             if (startDatePicker) {
@@ -1489,7 +1489,7 @@
         document.addEventListener('DOMContentLoaded', function() {
             // 添加测试数据
             const now = new Date();
-            const lang = localStorage.getItem('language') || 'zh';
+            const lang = localStorage.getItem('language') || 'en';
 
             alarmData = [
                 {

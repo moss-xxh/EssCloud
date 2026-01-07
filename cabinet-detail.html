@@ -5004,7 +5004,7 @@
 
             const today = new Date();
             // 获取当前语言设置
-            const currentLanguage = localStorage.getItem('language') || 'zh';
+            const currentLanguage = localStorage.getItem('language') || 'en';
 
             switch(timeType) {
                 case 'day':
@@ -5200,7 +5200,7 @@
 
         // 获取翻译文本的辅助函数
         function getTranslation(key) {
-            const lang = localStorage.getItem('language') || 'zh';
+            const lang = localStorage.getItem('language') || 'en';
             return translations[lang][key] || key;
         }
 
